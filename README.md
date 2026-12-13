@@ -20,6 +20,17 @@ That keeps the system and the display awake for one hour. Press **Ctrl+C** to st
 
 Pasting works even when script files are blocked, because the execution policy applies to script files and profiles, not to text typed at the prompt ([Microsoft](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_execution_policies)). It does not work if the session is in Constrained Language mode. The command tells you so in one line.
 
+## Install
+
+There is nothing to install. These are the ways to get the command:
+
+| Route | How | Good to know |
+|---|---|---|
+| Paste it | Follow the [quick start](#quick-start) | No download. Works when script files are blocked. Lasts for that window only |
+| Download the release file | Get `caffeinate.ps1` from the [latest release](https://github.com/ysskrishna/keep-windows-awake/releases/latest), then run `.\caffeinate.ps1 -d -t 3600` | Needs script files to be allowed. Each release has a SHA-256 file to check the download |
+
+Checking a download and loading the command in every new window are in [docs/install.md](docs/install.md).
+
 ## Which method works on my laptop?
 
 | Your situation | What to use |
